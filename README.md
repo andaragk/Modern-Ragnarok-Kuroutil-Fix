@@ -1,4 +1,4 @@
-# Modern Ragnarok Kuroutil Fix
+# Modern Ragnarok Kuroutils Fix
 
 Small NeoForge patch for a startup crash encountered with **Apotheosis Modern Ragnarok Zero** on Minecraft 1.21.1.
 
