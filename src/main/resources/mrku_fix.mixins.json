@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.andaragk.mrku_fix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RpcSerializersMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
